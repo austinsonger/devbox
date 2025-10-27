@@ -45,7 +45,7 @@ require (
 	go.jetpack.io/pkg v0.0.0-20241025195518-152e59e26d5d
 	golang.org/x/exp v0.0.0-20240604190554-fc45aab8b7f8
 	golang.org/x/mod v0.18.0
-	golang.org/x/oauth2 v0.21.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.7.0
 	golang.org/x/tools v0.22.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
